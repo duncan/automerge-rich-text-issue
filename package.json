@@ -1,5 +1,5 @@
 {
-  "name": "automerge-updatespans-repro",
+  "name": "automerge-rich-text-issue",
   "private": true,
   "type": "module",
   "description": "updateSpans inside changeAt diffs against the current text, not the text at the given heads",
