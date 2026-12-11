@@ -1,0 +1,13 @@
+{
+  "name": "automerge-updatespans-repro",
+  "private": true,
+  "type": "module",
+  "description": "updateSpans inside changeAt diffs against the current text, not the text at the given heads",
+  "scripts": {
+    "repro": "node repro.mjs",
+    "matrix": "node matrix.mjs"
+  },
+  "dependencies": {
+    "@automerge/automerge": "3.5.0"
+  }
+}
